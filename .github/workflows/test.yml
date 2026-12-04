@@ -1,23 +1,19 @@
 name: Test Build
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - '**'
-      # - '!**/assets/**'
-      # - '!**.md'
-      - '!**/ISSUE_TEMPLATE/**'
-      - '!**/modules/web/**'
-  pull_request:
-    paths-ignore:
-      - '**/modules/web/**'
-  workflow_run:
-    workflows: [Build Web]
-    branches: [main]
-    types:
-      - completed
+  # 改为仅手动触发，避免每次推送都跑完整构建
+  # push:
+  #   branches:
+  #     - main
+  #   paths:
+  #     - '**'
+  #     # - '!**/assets/**'
+  #     # - '!**.md'
+  #     - '!**/ISSUE_TEMPLATE/**'
+  #     - '!**/modules/web/**'
+  # pull_request:
+  #   paths-ignore:
+  #     - '**/modules/web/**'
   workflow_dispatch:
 
 concurrency:
