@@ -293,10 +293,10 @@ const fontSize = computed(() => {
   return store.config.fontSize
 })
 const moreFontSize = () => {
-  if (store.config.fontSize < 48) store.config.fontSize += 2
+  if (store.config.fontSize < 48) store.config.fontSize += 1
 }
 const lessFontSize = () => {
-  if (store.config.fontSize > 12) store.config.fontSize -= 2
+  if (store.config.fontSize > 12) store.config.fontSize -= 1
 }
 
 //字 行 段落间距
